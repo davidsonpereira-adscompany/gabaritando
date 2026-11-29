@@ -2440,17 +2440,17 @@
     },
     {
       "data": "2026-11-27",
-      "investido": 34.85,
+      "investido": 34.88,
       "conversas": 0,
-      "alcance": 2662,
-      "impressoes": 4088,
+      "alcance": 2667,
+      "impressoes": 4094,
       "cliques": 25,
       "engajamentos": 90,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 34.85,
+          "investido": 34.88,
           "conversas": 0,
-          "alcance": 2662
+          "alcance": 2667
         },
         "CJ01 | Bahia 18-40": {
           "investido": 0.0,
@@ -2463,17 +2463,40 @@
     },
     {
       "data": "2026-11-28",
-      "investido": 2.47,
+      "investido": 21.35,
       "conversas": 0,
-      "alcance": 187,
-      "impressoes": 207,
-      "cliques": 3,
-      "engajamentos": 6,
+      "alcance": 1839,
+      "impressoes": 2564,
+      "cliques": 15,
+      "engajamentos": 104,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 2.47,
+          "investido": 21.35,
           "conversas": 0,
-          "alcance": 192
+          "alcance": 1839
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-11-29",
+      "investido": 5.63,
+      "conversas": 0,
+      "alcance": 273,
+      "impressoes": 315,
+      "cliques": 2,
+      "engajamentos": 9,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 5.63,
+          "conversas": 0,
+          "alcance": 273
         },
         "CJ01 | Bahia 18-40": {
           "investido": 0.0,
@@ -2489,11 +2512,11 @@
     {
       "id": "120256503276500367",
       "nome": "CJ02 | Bahia 18-40",
-      "investido": 2826.49,
+      "investido": 2851.03,
       "conversas": 2,
-      "alcance": 138806,
-      "impressoes": 391910,
-      "cliques": 3384,
+      "alcance": 139312,
+      "impressoes": 394588,
+      "cliques": 3398,
       "status": "ACTIVE"
     },
     {
@@ -2512,34 +2535,100 @@
       "id": "120256503297030367",
       "nome": "[ADS11][VIDEO][GERAL - QUEM JA PASSOU]",
       "grupo": "CJ02",
-      "investido": 630.02,
+      "investido": 634.16,
       "conversas": 1,
-      "alcance": 49439,
-      "impressoes": 101012,
-      "cliques": 924,
+      "alcance": 49504,
+      "impressoes": 101382,
+      "cliques": 927,
       "status": "ACTIVE"
     },
     {
       "id": "120256503280940367",
       "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
       "grupo": "CJ02",
-      "investido": 214.23,
+      "investido": 216.0,
       "conversas": 0,
-      "alcance": 13173,
-      "impressoes": 29339,
-      "cliques": 218,
+      "alcance": 13264,
+      "impressoes": 29540,
+      "cliques": 220,
       "status": "ACTIVE"
     },
     {
       "id": "120256503311590367",
       "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
       "grupo": "CJ02",
-      "investido": 1386.69,
+      "investido": 1405.29,
       "conversas": 1,
-      "alcance": 81471,
-      "impressoes": 199092,
-      "cliques": 1672,
+      "alcance": 81770,
+      "impressoes": 201196,
+      "cliques": 1681,
       "status": "ACTIVE"
+    },
+    {
+      "id": "120256232038120367",
+      "nome": "[ADS03][VIDEO][GERAL - DEPOIMENTO ALUNO]",
+      "grupo": "CJ01",
+      "investido": 2.12,
+      "conversas": 0,
+      "alcance": 227,
+      "impressoes": 233,
+      "cliques": 5,
+      "status": "ADSET_PAUSED"
+    },
+    {
+      "id": "120256232036610367",
+      "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
+      "grupo": "CJ01",
+      "investido": 2.21,
+      "conversas": 0,
+      "alcance": 246,
+      "impressoes": 283,
+      "cliques": 2,
+      "status": "ADSET_PAUSED"
+    },
+    {
+      "id": "120256232035470367",
+      "nome": "[ADS01][VIDEO][PCBA - EDITAL JA SAIU]",
+      "grupo": "CJ01",
+      "investido": 0.73,
+      "conversas": 0,
+      "alcance": 61,
+      "impressoes": 68,
+      "cliques": 0,
+      "status": "ADSET_PAUSED"
+    },
+    {
+      "id": "120256228490750367",
+      "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
+      "grupo": "CJ01",
+      "investido": 268.89,
+      "conversas": 21,
+      "alcance": 36477,
+      "impressoes": 51642,
+      "cliques": 475,
+      "status": "ADSET_PAUSED"
+    },
+    {
+      "id": "120256228484200367",
+      "nome": "[ADS18][IMG][GERAL - EDITAIS SAINDO]",
+      "grupo": "CJ01",
+      "investido": 9.88,
+      "conversas": 2,
+      "alcance": 3106,
+      "impressoes": 3288,
+      "cliques": 23,
+      "status": "ADSET_PAUSED"
+    },
+    {
+      "id": "120256228434010367",
+      "nome": "[ADS17][IMG][PCBA - 500 VAGAS]",
+      "grupo": "CJ01",
+      "investido": 1.93,
+      "conversas": 1,
+      "alcance": 207,
+      "impressoes": 230,
+      "cliques": 3,
+      "status": "ADSET_PAUSED"
     },
     {
       "id": "120257473857810367",
@@ -2949,72 +3038,6 @@
       "status": "PAUSED"
     },
     {
-      "id": "120256232038120367",
-      "nome": "[ADS03][VIDEO][GERAL - DEPOIMENTO ALUNO]",
-      "grupo": "CJ01",
-      "investido": 2.12,
-      "conversas": 0,
-      "alcance": 227,
-      "impressoes": 233,
-      "cliques": 5,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120256232036610367",
-      "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
-      "grupo": "CJ01",
-      "investido": 2.21,
-      "conversas": 0,
-      "alcance": 246,
-      "impressoes": 283,
-      "cliques": 2,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120256232035470367",
-      "nome": "[ADS01][VIDEO][PCBA - EDITAL JA SAIU]",
-      "grupo": "CJ01",
-      "investido": 0.73,
-      "conversas": 0,
-      "alcance": 61,
-      "impressoes": 68,
-      "cliques": 0,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120256228490750367",
-      "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
-      "grupo": "CJ01",
-      "investido": 268.89,
-      "conversas": 21,
-      "alcance": 36477,
-      "impressoes": 51642,
-      "cliques": 475,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120256228484200367",
-      "nome": "[ADS18][IMG][GERAL - EDITAIS SAINDO]",
-      "grupo": "CJ01",
-      "investido": 9.88,
-      "conversas": 2,
-      "alcance": 3106,
-      "impressoes": 3288,
-      "cliques": 23,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120256228434010367",
-      "nome": "[ADS17][IMG][PCBA - 500 VAGAS]",
-      "grupo": "CJ01",
-      "investido": 1.93,
-      "conversas": 1,
-      "alcance": 207,
-      "impressoes": 230,
-      "cliques": 3,
-      "status": "ADSET_PAUSED"
-    },
-    {
       "id": "120256232059430367",
       "nome": "[ADS06][VIDEO][GERAL - MESA 02]",
       "grupo": "CJ01",
@@ -3409,11 +3432,12 @@
     "2026-11-25T07:05:00-03:00",
     "2026-11-26T07:05-03:00",
     "2026-11-27T07:09-03:00",
-    "2026-11-28T07:10:00-03:00"
+    "2026-11-28T07:10:00-03:00",
+    "2026-11-29T07:10:00-03:00"
   ],
-  "leitura": "<strong>Investimos bem e alcançamos muita gente, mas as vendas pela página continuam raras.</strong> Desde 13/08 já foram R$ 3.112,25 investidos e mais de 165 mil pessoas alcançadas, porém apenas 2 vendas confirmadas pela página — a última em 09/11, já são 19 dias sem nenhuma venda nova. Ontem (27/11) o investimento foi de R$ 34,85, dentro do padrão dos últimos dias, sem venda registrada. O grupo CJ02 (Bahia 18-40, ativo) é quem está entregando o alcance; o anúncio ADS11 (depoimento de quem já passou) foi o que trouxe venda com menor custo. Próximo passo: revisar com o Davidson o registro de compras no site, já que o alcance está bom mas a conversão em venda não está acompanhando.",
+  "leitura": "<strong>Desde 13/08 investimos bem e alcançamos muita gente, mas o custo por venda pela página está muito alto.</strong> Já foram R$ 3.136,79 investidos e mais de 179 mil pessoas alcançadas, porém apenas 2 vendas confirmadas pela página desde o início — a última em 09/11, já são 20 dias sem venda nova, um custo médio de R$ 1.568,40 por venda; ontem (28/11) o investimento foi de R$ 21,35, sem venda registrada, dentro do padrão dos últimos dias. O grupo CJ02 (Bahia 18-40, ativo) é quem está entregando o alcance e as duas vendas confirmadas, com destaque para o anúncio ADS19 (soldado - 2500 vagas) e o ADS11 (quem já passou); próximo passo é revisar com o Davidson o registro de compras no site, pois o alcance está bom mas a conversão em venda continua muito baixa.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-11-28T07:10:00-03:00"
+  "atualizado_em": "2026-11-29T07:10:00-03:00"
 }
