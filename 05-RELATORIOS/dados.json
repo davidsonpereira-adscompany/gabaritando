@@ -2486,17 +2486,40 @@
     },
     {
       "data": "2026-11-29",
-      "investido": 5.63,
+      "investido": 38.87,
       "conversas": 0,
-      "alcance": 273,
-      "impressoes": 315,
-      "cliques": 2,
-      "engajamentos": 9,
+      "alcance": 3786,
+      "impressoes": 5072,
+      "cliques": 37,
+      "engajamentos": 189,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 5.63,
+          "investido": 38.87,
           "conversas": 0,
-          "alcance": 273
+          "alcance": 3786
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-11-30",
+      "investido": 2.52,
+      "conversas": 0,
+      "alcance": 278,
+      "impressoes": 311,
+      "cliques": 5,
+      "engajamentos": 5,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 2.53,
+          "conversas": 0,
+          "alcance": 279
         },
         "CJ01 | Bahia 18-40": {
           "investido": 0.0,
@@ -2512,11 +2535,11 @@
     {
       "id": "120256503276500367",
       "nome": "CJ02 | Bahia 18-40",
-      "investido": 2851.03,
+      "investido": 2886.79,
       "conversas": 2,
-      "alcance": 139312,
-      "impressoes": 394588,
-      "cliques": 3398,
+      "alcance": 141274,
+      "impressoes": 399656,
+      "cliques": 3438,
       "status": "ACTIVE"
     },
     {
@@ -2535,33 +2558,33 @@
       "id": "120256503297030367",
       "nome": "[ADS11][VIDEO][GERAL - QUEM JA PASSOU]",
       "grupo": "CJ02",
-      "investido": 634.16,
+      "investido": 639.52,
       "conversas": 1,
-      "alcance": 49504,
-      "impressoes": 101382,
-      "cliques": 927,
+      "alcance": 49618,
+      "impressoes": 102000,
+      "cliques": 929,
       "status": "ACTIVE"
     },
     {
       "id": "120256503280940367",
       "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
       "grupo": "CJ02",
-      "investido": 216.0,
+      "investido": 219.83,
       "conversas": 0,
-      "alcance": 13264,
-      "impressoes": 29540,
-      "cliques": 220,
+      "alcance": 13471,
+      "impressoes": 29935,
+      "cliques": 225,
       "status": "ACTIVE"
     },
     {
       "id": "120256503311590367",
       "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
       "grupo": "CJ02",
-      "investido": 1405.29,
+      "investido": 1431.86,
       "conversas": 1,
-      "alcance": 81770,
-      "impressoes": 201196,
-      "cliques": 1681,
+      "alcance": 83273,
+      "impressoes": 205251,
+      "cliques": 1714,
       "status": "ACTIVE"
     },
     {
@@ -3433,11 +3456,12 @@
     "2026-11-26T07:05-03:00",
     "2026-11-27T07:09-03:00",
     "2026-11-28T07:10:00-03:00",
-    "2026-11-29T07:10:00-03:00"
+    "2026-11-29T07:10:00-03:00",
+    "2026-11-30T07:10:00-03:00"
   ],
-  "leitura": "<strong>Desde 13/08 investimos bem e alcançamos muita gente, mas o custo por venda pela página está muito alto.</strong> Já foram R$ 3.136,79 investidos e mais de 179 mil pessoas alcançadas, porém apenas 2 vendas confirmadas pela página desde o início — a última em 09/11, já são 20 dias sem venda nova, um custo médio de R$ 1.568,40 por venda; ontem (28/11) o investimento foi de R$ 21,35, sem venda registrada, dentro do padrão dos últimos dias. O grupo CJ02 (Bahia 18-40, ativo) é quem está entregando o alcance e as duas vendas confirmadas, com destaque para o anúncio ADS19 (soldado - 2500 vagas) e o ADS11 (quem já passou); próximo passo é revisar com o Davidson o registro de compras no site, pois o alcance está bom mas a conversão em venda continua muito baixa.",
+  "leitura": "<strong>O custo por venda pela página continua muito alto, e já são 21 dias sem nenhuma venda nova.</strong> Desde 13/08 investimos R$ 3.172,55 e alcançamos mais de 343 mil pessoas, mas apenas 2 vendas foram confirmadas pela página desde o início da campanha, a última em 09/11, um custo médio de R$ 1.586,28 por venda; ontem (29/11) o investimento foi de R$ 38,87, sem venda registrada. O grupo CJ02 (Bahia 18-40, ativo) é quem está entregando o alcance e as duas vendas, com destaque para o anúncio ADS19 (soldado - 2500 vagas) e o ADS11 (quem já passou); o próximo passo é revisar com o Davidson o registro de compras no site, já que o alcance está bom mas a conversão em venda continua muito baixa.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-11-29T07:10:00-03:00"
+  "atualizado_em": "2026-11-30T07:10:00-03:00"
 }
