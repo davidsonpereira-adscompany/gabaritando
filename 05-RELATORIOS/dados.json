@@ -2486,17 +2486,17 @@
     },
     {
       "data": "2026-11-29",
-      "investido": 38.87,
+      "investido": 39.0,
       "conversas": 0,
-      "alcance": 3786,
-      "impressoes": 5072,
+      "alcance": 3800,
+      "impressoes": 5081,
       "cliques": 37,
       "engajamentos": 189,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 38.87,
+          "investido": 39.0,
           "conversas": 0,
-          "alcance": 3786
+          "alcance": 3800
         },
         "CJ01 | Bahia 18-40": {
           "investido": 0.0,
@@ -2509,17 +2509,40 @@
     },
     {
       "data": "2026-11-30",
-      "investido": 2.52,
+      "investido": 35.6,
       "conversas": 0,
-      "alcance": 278,
-      "impressoes": 311,
-      "cliques": 5,
-      "engajamentos": 5,
+      "alcance": 3349,
+      "impressoes": 5087,
+      "cliques": 50,
+      "engajamentos": 95,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 2.53,
+          "investido": 35.6,
           "conversas": 0,
-          "alcance": 279
+          "alcance": 3349
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-01",
+      "investido": 4.21,
+      "conversas": 0,
+      "alcance": 488,
+      "impressoes": 565,
+      "cliques": 12,
+      "engajamentos": 20,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 4.21,
+          "conversas": 0,
+          "alcance": 494
         },
         "CJ01 | Bahia 18-40": {
           "investido": 0.0,
@@ -2535,11 +2558,11 @@
     {
       "id": "120256503276500367",
       "nome": "CJ02 | Bahia 18-40",
-      "investido": 2886.79,
+      "investido": 2924.21,
       "conversas": 2,
-      "alcance": 141274,
-      "impressoes": 399656,
-      "cliques": 3438,
+      "alcance": 142733,
+      "impressoes": 405021,
+      "cliques": 3495,
       "status": "ACTIVE"
     },
     {
@@ -2558,21 +2581,21 @@
       "id": "120256503297030367",
       "nome": "[ADS11][VIDEO][GERAL - QUEM JA PASSOU]",
       "grupo": "CJ02",
-      "investido": 639.52,
+      "investido": 641.28,
       "conversas": 1,
-      "alcance": 49618,
-      "impressoes": 102000,
-      "cliques": 929,
+      "alcance": 49823,
+      "impressoes": 102219,
+      "cliques": 930,
       "status": "ACTIVE"
     },
     {
       "id": "120256503280940367",
       "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
       "grupo": "CJ02",
-      "investido": 219.83,
+      "investido": 220.46,
       "conversas": 0,
-      "alcance": 13471,
-      "impressoes": 29935,
+      "alcance": 13498,
+      "impressoes": 30014,
       "cliques": 225,
       "status": "ACTIVE"
     },
@@ -2580,11 +2603,11 @@
       "id": "120256503311590367",
       "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
       "grupo": "CJ02",
-      "investido": 1431.86,
+      "investido": 1466.84,
       "conversas": 1,
-      "alcance": 83273,
-      "impressoes": 205251,
-      "cliques": 1714,
+      "alcance": 85161,
+      "impressoes": 210310,
+      "cliques": 1770,
       "status": "ACTIVE"
     },
     {
@@ -3457,11 +3480,12 @@
     "2026-11-27T07:09-03:00",
     "2026-11-28T07:10:00-03:00",
     "2026-11-29T07:10:00-03:00",
-    "2026-11-30T07:10:00-03:00"
+    "2026-11-30T07:10:00-03:00",
+    "2026-12-01T07:05:00-03:00"
   ],
-  "leitura": "<strong>O custo por venda pela página continua muito alto, e já são 21 dias sem nenhuma venda nova.</strong> Desde 13/08 investimos R$ 3.172,55 e alcançamos mais de 343 mil pessoas, mas apenas 2 vendas foram confirmadas pela página desde o início da campanha, a última em 09/11, um custo médio de R$ 1.586,28 por venda; ontem (29/11) o investimento foi de R$ 38,87, sem venda registrada. O grupo CJ02 (Bahia 18-40, ativo) é quem está entregando o alcance e as duas vendas, com destaque para o anúncio ADS19 (soldado - 2500 vagas) e o ADS11 (quem já passou); o próximo passo é revisar com o Davidson o registro de compras no site, já que o alcance está bom mas a conversão em venda continua muito baixa.",
+  "leitura": "<strong>O custo por venda pela página continua muito alto, já são mais de 3 semanas sem venda nova.</strong> Desde 13/08 investimos R$ 3.205,76 e alcançamos mais de 142 mil pessoas pelo grupo ativo, mas apenas 2 vendas foram confirmadas pela página desde o início, a última em 09/11, um custo médio de R$ 1.602,88 por venda; ontem (30/11) o investimento foi de R$ 35,60, sem venda registrada. O grupo CJ02 é o único ativo e concentra as duas vendas, com destaque para o anúncio [ADS11][VIDEO][GERAL - QUEM JA PASSOU]; o próximo passo é revisar com o Davidson se o registro de compras no site está funcionando corretamente, já que o alcance é bom mas a conversão em venda continua muito baixa.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-11-30T07:10:00-03:00"
+  "atualizado_em": "2026-12-01T07:05:00-03:00"
 }
