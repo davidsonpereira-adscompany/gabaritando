@@ -10,12 +10,17 @@
       "engajamentos": 0,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -33,12 +38,17 @@
       "engajamentos": 0,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -56,12 +66,17 @@
       "engajamentos": 0,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -79,12 +94,17 @@
       "engajamentos": 0,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -102,12 +122,17 @@
       "engajamentos": 0,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -118,21 +143,26 @@
     {
       "data": "2026-08-18",
       "investido": 27.24,
-      "conversas": 3,
+      "conversas": 0,
       "alcance": 4727,
       "impressoes": 4967,
       "cliques": 34,
       "engajamentos": 70,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
           "investido": 27.24,
-          "conversas": 3,
+          "conversas": 0,
           "alcance": 4727
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -141,21 +171,26 @@
     {
       "data": "2026-08-19",
       "investido": 51.92,
-      "conversas": 6,
+      "conversas": 0,
       "alcance": 9240,
       "impressoes": 10503,
       "cliques": 82,
       "engajamentos": 111,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
           "investido": 51.92,
-          "conversas": 6,
+          "conversas": 0,
           "alcance": 9240
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -164,21 +199,26 @@
     {
       "data": "2026-08-20",
       "investido": 35.38,
-      "conversas": 1,
+      "conversas": 0,
       "alcance": 5579,
       "impressoes": 6238,
       "cliques": 64,
       "engajamentos": 84,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
           "investido": 35.38,
-          "conversas": 1,
+          "conversas": 0,
           "alcance": 5579
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -187,21 +227,26 @@
     {
       "data": "2026-08-21",
       "investido": 51.85,
-      "conversas": 3,
+      "conversas": 0,
       "alcance": 9921,
       "impressoes": 11065,
       "cliques": 103,
       "engajamentos": 156,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
           "investido": 51.85,
-          "conversas": 3,
+          "conversas": 0,
           "alcance": 9921
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -210,21 +255,26 @@
     {
       "data": "2026-08-22",
       "investido": 43.6,
-      "conversas": 3,
+      "conversas": 0,
       "alcance": 8043,
       "impressoes": 8886,
       "cliques": 67,
       "engajamentos": 78,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
           "investido": 43.6,
-          "conversas": 3,
+          "conversas": 0,
           "alcance": 8043
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -233,21 +283,26 @@
     {
       "data": "2026-08-23",
       "investido": 25.48,
-      "conversas": 6,
+      "conversas": 0,
       "alcance": 3894,
       "impressoes": 4319,
       "cliques": 57,
       "engajamentos": 67,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
           "investido": 25.48,
-          "conversas": 6,
+          "conversas": 0,
           "alcance": 3894
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -256,21 +311,26 @@
     {
       "data": "2026-08-24",
       "investido": 39.81,
-      "conversas": 2,
+      "conversas": 0,
       "alcance": 6918,
       "impressoes": 7827,
       "cliques": 84,
       "engajamentos": 100,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         },
         "CJ01 | Bahia 18-40": {
           "investido": 39.81,
-          "conversas": 2,
+          "conversas": 0,
           "alcance": 6918
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -294,6 +354,11 @@
           "investido": 10.48,
           "conversas": 0,
           "alcance": 1862
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -314,7 +379,12 @@
           "alcance": 159
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -337,7 +407,12 @@
           "alcance": 1187
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -360,7 +435,12 @@
           "alcance": 3951
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -383,7 +463,12 @@
           "alcance": 4856
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -406,7 +491,12 @@
           "alcance": 3205
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -429,7 +519,12 @@
           "alcance": 2746
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -452,7 +547,12 @@
           "alcance": 1661
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -475,7 +575,12 @@
           "alcance": 1565
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -498,7 +603,12 @@
           "alcance": 2119
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -521,7 +631,12 @@
           "alcance": 2256
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -544,7 +659,12 @@
           "alcance": 1138
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -567,7 +687,12 @@
           "alcance": 1796
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -590,7 +715,12 @@
           "alcance": 1376
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -613,7 +743,12 @@
           "alcance": 2294
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -636,7 +771,12 @@
           "alcance": 2256
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -659,7 +799,12 @@
           "alcance": 2349
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -682,7 +827,12 @@
           "alcance": 2307
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -705,7 +855,12 @@
           "alcance": 1870
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -728,7 +883,12 @@
           "alcance": 2448
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -751,7 +911,12 @@
           "alcance": 1744
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -774,7 +939,12 @@
           "alcance": 3126
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -797,7 +967,12 @@
           "alcance": 3536
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -820,7 +995,12 @@
           "alcance": 2643
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -843,7 +1023,12 @@
           "alcance": 2425
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -866,7 +1051,12 @@
           "alcance": 3924
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -889,7 +1079,12 @@
           "alcance": 3821
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -912,7 +1107,12 @@
           "alcance": 5300
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -935,7 +1135,12 @@
           "alcance": 4356
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -958,7 +1163,12 @@
           "alcance": 3377
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -981,7 +1191,12 @@
           "alcance": 1737
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1004,7 +1219,12 @@
           "alcance": 2810
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1027,7 +1247,12 @@
           "alcance": 2888
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1050,7 +1275,12 @@
           "alcance": 1979
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1073,7 +1303,12 @@
           "alcance": 2646
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1096,7 +1331,12 @@
           "alcance": 2068
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1119,7 +1359,12 @@
           "alcance": 1765
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1142,7 +1387,12 @@
           "alcance": 1378
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1165,7 +1415,12 @@
           "alcance": 2674
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1188,7 +1443,12 @@
           "alcance": 2689
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1211,7 +1471,12 @@
           "alcance": 5320
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1234,7 +1499,12 @@
           "alcance": 3711
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1257,7 +1527,12 @@
           "alcance": 3749
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1280,7 +1555,12 @@
           "alcance": 2225
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1303,7 +1583,12 @@
           "alcance": 1976
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1326,7 +1611,12 @@
           "alcance": 2202
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1349,7 +1639,12 @@
           "alcance": 2503
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1372,7 +1667,12 @@
           "alcance": 2920
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1395,7 +1695,12 @@
           "alcance": 3513
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1418,7 +1723,12 @@
           "alcance": 3406
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1441,7 +1751,12 @@
           "alcance": 3345
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1464,7 +1779,12 @@
           "alcance": 2605
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1487,7 +1807,12 @@
           "alcance": 3203
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1510,7 +1835,12 @@
           "alcance": 3446
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1533,7 +1863,12 @@
           "alcance": 9107
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1556,7 +1891,12 @@
           "alcance": 4521
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1579,7 +1919,12 @@
           "alcance": 4267
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1602,7 +1947,12 @@
           "alcance": 4723
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1625,7 +1975,12 @@
           "alcance": 4848
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1648,7 +2003,12 @@
           "alcance": 1236
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1671,7 +2031,12 @@
           "alcance": 5252
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1694,7 +2059,12 @@
           "alcance": 13288
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1717,7 +2087,12 @@
           "alcance": 4775
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1740,7 +2115,12 @@
           "alcance": 4383
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1763,7 +2143,12 @@
           "alcance": 5320
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1786,7 +2171,12 @@
           "alcance": 2778
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1809,7 +2199,12 @@
           "alcance": 5247
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1832,7 +2227,12 @@
           "alcance": 1641
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1855,7 +2255,12 @@
           "alcance": 4096
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1878,7 +2283,12 @@
           "alcance": 3121
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1901,7 +2311,12 @@
           "alcance": 5317
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1924,7 +2339,12 @@
           "alcance": 4695
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1947,7 +2367,12 @@
           "alcance": 2506
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1970,7 +2395,12 @@
           "alcance": 1448
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -1993,7 +2423,12 @@
           "alcance": 2106
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2016,7 +2451,12 @@
           "alcance": 3338
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2039,7 +2479,12 @@
           "alcance": 3298
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2062,7 +2507,12 @@
           "alcance": 2360
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2085,7 +2535,12 @@
           "alcance": 1282
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2108,7 +2563,12 @@
           "alcance": 1862
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2131,7 +2591,12 @@
           "alcance": 2447
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2154,7 +2619,12 @@
           "alcance": 2076
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2177,7 +2647,12 @@
           "alcance": 4506
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2200,7 +2675,12 @@
           "alcance": 2411
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2223,7 +2703,12 @@
           "alcance": 2160
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2246,7 +2731,12 @@
           "alcance": 1920
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2269,7 +2759,12 @@
           "alcance": 2779
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2292,7 +2787,12 @@
           "alcance": 2188
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2315,7 +2815,12 @@
           "alcance": 1789
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2338,7 +2843,12 @@
           "alcance": 2888
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2361,7 +2871,12 @@
           "alcance": 2525
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2384,7 +2899,12 @@
           "alcance": 2646
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2407,7 +2927,12 @@
           "alcance": 2102
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2430,7 +2955,12 @@
           "alcance": 2435
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2453,7 +2983,12 @@
           "alcance": 2667
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2476,7 +3011,12 @@
           "alcance": 1839
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2499,7 +3039,12 @@
           "alcance": 3800
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2509,20 +3054,25 @@
     },
     {
       "data": "2026-11-30",
-      "investido": 35.6,
+      "investido": 35.66,
       "conversas": 0,
-      "alcance": 3349,
-      "impressoes": 5087,
+      "alcance": 3353,
+      "impressoes": 5095,
       "cliques": 50,
       "engajamentos": 95,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 35.6,
+          "investido": 35.66,
           "conversas": 0,
-          "alcance": 3349
+          "alcance": 3353
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
         }
@@ -2532,22 +3082,55 @@
     },
     {
       "data": "2026-12-01",
-      "investido": 4.21,
+      "investido": 27.08,
       "conversas": 0,
-      "alcance": 488,
-      "impressoes": 565,
-      "cliques": 12,
-      "engajamentos": 20,
+      "alcance": 3008,
+      "impressoes": 4243,
+      "cliques": 53,
+      "engajamentos": 118,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 4.21,
+          "investido": 23.68,
           "conversas": 0,
-          "alcance": 494
+          "alcance": 2639
         },
         "CJ01 | Bahia 18-40": {
-          "investido": 0.0,
+          "investido": 0,
           "conversas": 0,
           "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 3.4,
+          "conversas": 0,
+          "alcance": 349
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-02",
+      "investido": 3.07,
+      "conversas": 0,
+      "alcance": 309,
+      "impressoes": 364,
+      "cliques": 2,
+      "engajamentos": 4,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 2.73,
+          "conversas": 0,
+          "alcance": 284
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0.39,
+          "conversas": 0,
+          "alcance": 32
         }
       },
       "vendas": null,
@@ -2558,882 +3141,144 @@
     {
       "id": "120256503276500367",
       "nome": "CJ02 | Bahia 18-40",
-      "investido": 2924.21,
+      "investido": 2946.42,
       "conversas": 2,
-      "alcance": 142733,
-      "impressoes": 405021,
-      "cliques": 3495,
+      "alcance": 143139,
+      "impressoes": 408675,
+      "cliques": 3537,
       "status": "ACTIVE"
     },
     {
       "id": "120256226916110367",
       "nome": "CJ01 | Bahia 18-40",
       "investido": 285.76,
-      "conversas": 24,
+      "conversas": 0,
       "alcance": 40356,
       "impressoes": 55744,
       "cliques": 508,
       "status": "PAUSED"
+    },
+    {
+      "id": "120258119597930367",
+      "nome": "CJ03 | Remarketing",
+      "investido": 3.79,
+      "conversas": 0,
+      "alcance": 381,
+      "impressoes": 381,
+      "cliques": 1,
+      "status": "ACTIVE"
     }
   ],
   "anuncios": [
     {
-      "id": "120256503297030367",
-      "nome": "[ADS11][VIDEO][GERAL - QUEM JA PASSOU]",
+      "id": "120256503311590367",
+      "nome": "ADS19 | SOLDADO - 2500 VAGAS",
       "grupo": "CJ02",
-      "investido": 641.28,
+      "investido": 1473.08,
       "conversas": 1,
-      "alcance": 49823,
-      "impressoes": 102219,
-      "cliques": 930,
+      "alcance": 85344,
+      "impressoes": 211553,
+      "cliques": 1778,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "120256503297030367",
+      "nome": "ADS11 | GERAL - QUEM JA PASSOU",
+      "grupo": "CJ02",
+      "investido": 643.3,
+      "conversas": 1,
+      "alcance": 49842,
+      "impressoes": 102446,
+      "cliques": 933,
       "status": "ACTIVE"
     },
     {
       "id": "120256503280940367",
-      "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
+      "nome": "ADS02 | GERAL - TODO MUNDO QUER SER POLICIAL",
       "grupo": "CJ02",
-      "investido": 220.46,
+      "investido": 221.13,
       "conversas": 0,
-      "alcance": 13498,
-      "impressoes": 30014,
-      "cliques": 225,
+      "alcance": 13512,
+      "impressoes": 30115,
+      "cliques": 229,
       "status": "ACTIVE"
-    },
-    {
-      "id": "120256503311590367",
-      "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
-      "grupo": "CJ02",
-      "investido": 1466.84,
-      "conversas": 1,
-      "alcance": 85161,
-      "impressoes": 210310,
-      "cliques": 1770,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "120256232038120367",
-      "nome": "[ADS03][VIDEO][GERAL - DEPOIMENTO ALUNO]",
-      "grupo": "CJ01",
-      "investido": 2.12,
-      "conversas": 0,
-      "alcance": 227,
-      "impressoes": 233,
-      "cliques": 5,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120256232036610367",
-      "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
-      "grupo": "CJ01",
-      "investido": 2.21,
-      "conversas": 0,
-      "alcance": 246,
-      "impressoes": 283,
-      "cliques": 2,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120256232035470367",
-      "nome": "[ADS01][VIDEO][PCBA - EDITAL JA SAIU]",
-      "grupo": "CJ01",
-      "investido": 0.73,
-      "conversas": 0,
-      "alcance": 61,
-      "impressoes": 68,
-      "cliques": 0,
-      "status": "ADSET_PAUSED"
     },
     {
       "id": "120256228490750367",
-      "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
+      "nome": "ADS19 | SOLDADO - 2500 VAGAS (anuncio pausado)",
       "grupo": "CJ01",
       "investido": 268.89,
-      "conversas": 21,
+      "conversas": 0,
       "alcance": 36477,
       "impressoes": 51642,
       "cliques": 475,
       "status": "ADSET_PAUSED"
     },
     {
-      "id": "120256228484200367",
-      "nome": "[ADS18][IMG][GERAL - EDITAIS SAINDO]",
-      "grupo": "CJ01",
-      "investido": 9.88,
-      "conversas": 2,
-      "alcance": 3106,
-      "impressoes": 3288,
-      "cliques": 23,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120256228434010367",
-      "nome": "[ADS17][IMG][PCBA - 500 VAGAS]",
-      "grupo": "CJ01",
-      "investido": 1.93,
-      "conversas": 1,
-      "alcance": 207,
-      "impressoes": 230,
-      "cliques": 3,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120257473857810367",
-      "nome": "[ADS39][IMG][PCBA - RETA FINAL]",
-      "grupo": "CJ02",
-      "investido": 35.2,
-      "conversas": 0,
-      "alcance": 2488,
-      "impressoes": 3835,
-      "cliques": 18,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503280010367",
-      "nome": "[ADS01][VIDEO][PCBA - EDITAL JA SAIU]",
-      "grupo": "CJ02",
-      "investido": 331.06,
-      "conversas": 0,
-      "alcance": 17641,
-      "impressoes": 34147,
-      "cliques": 372,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503309120367",
-      "nome": "[ADS17][IMG][PCBA - 500 VAGAS]",
-      "grupo": "CJ02",
-      "investido": 26.36,
-      "conversas": 0,
-      "alcance": 1305,
-      "impressoes": 1803,
-      "cliques": 9,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503287440367",
-      "nome": "[ADS03][VIDEO][GERAL - DEPOIMENTO ALUNO]",
-      "grupo": "CJ02",
-      "investido": 145.95,
-      "conversas": 0,
-      "alcance": 7589,
-      "impressoes": 15277,
-      "cliques": 123,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503289660367",
-      "nome": "[ADS06][VIDEO][GERAL - MESA 02]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503310280367",
-      "nome": "[ADS18][IMG][GERAL - EDITAIS SAINDO]",
-      "grupo": "CJ02",
-      "investido": 57.01,
-      "conversas": 0,
-      "alcance": 6121,
-      "impressoes": 7408,
-      "cliques": 48,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503291220367",
-      "nome": "[ADS07][VIDEO][GERAL - TENHO ALGO PRA TE CONTAR]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503306100367",
-      "nome": "[ADS16][VIDEO][GERAL - RUA 03]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503332680367",
-      "nome": "[ADS31][IMG][SOLDADO - URGENCIA]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503294440367",
-      "nome": "[ADS09][VIDEO][GERAL - SALA DE AULA 01]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503283450367",
-      "nome": "[ADS03][VIDEO][GERAL - DEPOIMENTO ALUNO]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503304380367",
-      "nome": "[ADS15][VIDEO][GERAL - RUA 02]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503295930367",
-      "nome": "[ADS10][VIDEO][GERAL - SALA DE AULA 02]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503293400367",
-      "nome": "[ADS08][VIDEO][GERAL - JA ESTAMOS EM AGOSTO]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503346030367",
-      "nome": "[ADS35][IMG][CFO - PRECO]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503284920367",
-      "nome": "[ADS04][VIDEO][GERAL - BOA NOTICIA]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503319190367",
-      "nome": "[ADS23][IMG][SOLDADO - PRECO R3]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503299480367",
-      "nome": "[ADS12][VIDEO][GERAL - ESTAMOS AQUI PRA TE PREPARAR]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503302820367",
-      "nome": "[ADS14][VIDEO][GERAL - POLTRONA]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503328960367",
-      "nome": "[ADS29][IMG][GERAL - PRECO]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503343510367",
-      "nome": "[ADS34][IMG][CFO - URGENCIA]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503330790367",
-      "nome": "[ADS30][IMG][SOLDADO - DADOS]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503354600367",
-      "nome": "[ADS38][IMG][PCBA - PRECO]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503288130367",
-      "nome": "[ADS05][VIDEO][GERAL - DUAS HORAS POR DIA]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503314700367",
-      "nome": "[ADS20][IMG][GERAL - 3200 VAGAS]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503324360367",
-      "nome": "[ADS27][IMG][GERAL - DADOS]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503349920367",
-      "nome": "[ADS36][IMG][PCBA - DADOS]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503323580367",
-      "nome": "[ADS26][IMG][CFO - PRECO R4]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503337150367",
-      "nome": "[ADS32][IMG][SOLDADO - PRECO]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503321590367",
-      "nome": "[ADS24][IMG][CFO - 200 VAGAS]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503328080367",
-      "nome": "[ADS28][IMG][GERAL - URGENCIA]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503300970367",
-      "nome": "[ADS13][VIDEO][GERAL - INTERPRETACAO DA LEI]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503353040367",
-      "nome": "[ADS37][IMG][PCBA - URGENCIA]",
-      "grupo": "CJ02",
-      "investido": 0.0,
+      "id": "120258120450320367",
+      "nome": "ADS40 | REMARKETING - PMBA COMANDANTE CONFIRMOU",
+      "grupo": "CJ03",
+      "investido": 4.98,
       "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503318130367",
-      "nome": "[ADS22][IMG][SOLDADO - EDITAL CHEGANDO]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503315690367",
-      "nome": "[ADS21][IMG][GERAL - PRECO R4]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503322630367",
-      "nome": "[ADS25][IMG][CFO - 1 LUGAR]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503340290367",
-      "nome": "[ADS33][IMG][CFO - DADOS]",
-      "grupo": "CJ02",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232059430367",
-      "nome": "[ADS06][VIDEO][GERAL - MESA 02]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256228650190367",
-      "nome": "[ADS22][IMG][SOLDADO - EDITAL CHEGANDO]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232137510367",
-      "nome": "[ADS16][VIDEO][GERAL - RUA 03]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232136800367",
-      "nome": "[ADS15][VIDEO][GERAL - RUA 02]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232134350367",
-      "nome": "[ADS13][VIDEO][GERAL - INTERPRETACAO DA LEI]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232135140367",
-      "nome": "[ADS14][VIDEO][GERAL - POLTRONA]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232114460367",
-      "nome": "[ADS12][VIDEO][GERAL - ESTAMOS AQUI PRA TE PREPARAR]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232089470367",
-      "nome": "[ADS09][VIDEO][GERAL - SALA DE AULA 01]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232112710367",
-      "nome": "[ADS11][VIDEO][GERAL - QUEM JA PASSOU]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232087340367",
-      "nome": "[ADS08][VIDEO][GERAL - JA ESTAMOS EM AGOSTO]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232109440367",
-      "nome": "[ADS10][VIDEO][GERAL - SALA DE AULA 02]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232085650367",
-      "nome": "[ADS07][VIDEO][GERAL - TENHO ALGO PRA TE CONTAR]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232057840367",
-      "nome": "[ADS05][VIDEO][GERAL - DUAS HORAS POR DIA]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256232052690367",
-      "nome": "[ADS04][VIDEO][GERAL - BOA NOTICIA]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256229510040367",
-      "nome": "[ADS38][IMG][PCBA - PRECO]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256229498650367",
-      "nome": "[ADS36][IMG][PCBA - DADOS]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256229503680367",
-      "nome": "[ADS37][IMG][PCBA - URGENCIA]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256229083490367",
-      "nome": "[ADS34][IMG][CFO - URGENCIA]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256229099680367",
-      "nome": "[ADS33][IMG][CFO - DADOS]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256229102370367",
-      "nome": "[ADS35][IMG][CFO - PRECO]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256228936500367",
-      "nome": "[ADS31][IMG][SOLDADO - URGENCIA]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256228942210367",
-      "nome": "[ADS32][IMG][SOLDADO - PRECO]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256228931750367",
-      "nome": "[ADS30][IMG][SOLDADO - DADOS]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256228890990367",
-      "nome": "[ADS29][IMG][GERAL - PRECO]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256228877060367",
-      "nome": "[ADS28][IMG][GERAL - URGENCIA]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256228862630367",
-      "nome": "[ADS27][IMG][GERAL - DADOS]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256228773670367",
-      "nome": "[ADS24][IMG][CFO - 200 VAGAS]",
-      "grupo": "CJ01",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
+      "alcance": 628,
+      "impressoes": 809,
+      "cliques": 11,
+      "status": "ACTIVE"
     },
     {
-      "id": "120256228786370367",
-      "nome": "[ADS25][IMG][CFO - 1 LUGAR]",
-      "grupo": "CJ01",
-      "investido": 0.0,
+      "id": "120258120452040367",
+      "nome": "ADS42 | REMARKETING - CFO OFICIAL NAO ESPERA",
+      "grupo": "CJ03",
+      "investido": 5.86,
       "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
+      "alcance": 620,
+      "impressoes": 851,
+      "cliques": 14,
+      "status": "ACTIVE"
     },
     {
-      "id": "120256228795020367",
-      "nome": "[ADS26][IMG][CFO - PRECO R4]",
-      "grupo": "CJ01",
-      "investido": 0.0,
+      "id": "120258120448290367",
+      "nome": "ADS46 | REMARKETING - SOLDADO FALTA VOCE NA FILA",
+      "grupo": "CJ03",
+      "investido": 2.88,
       "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
+      "alcance": 315,
+      "impressoes": 315,
+      "cliques": 1,
+      "status": "ACTIVE"
     },
     {
-      "id": "120256228578040367",
-      "nome": "[ADS20][IMG][GERAL - 3200 VAGAS]",
-      "grupo": "CJ01",
-      "investido": 0.0,
+      "id": "120258120449930367",
+      "nome": "ADS47 | REMARKETING - CFO NAO DEIXA PRA DEPOIS",
+      "grupo": "CJ03",
+      "investido": 0.91,
       "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
+      "alcance": 66,
+      "impressoes": 66,
       "cliques": 0,
-      "status": "PAUSED"
+      "status": "ACTIVE"
     },
     {
-      "id": "120256228652650367",
-      "nome": "[ADS23][IMG][SOLDADO - PRECO R3]",
-      "grupo": "CJ01",
-      "investido": 0.0,
+      "id": "120258120451770367",
+      "nome": "ADS41 | REMARKETING - SOLDADO TEM QUE ESTUDAR",
+      "grupo": "CJ03",
+      "investido": 0.76,
       "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
+      "alcance": 88,
+      "impressoes": 123,
+      "cliques": 1,
+      "status": "ACTIVE"
     },
     {
-      "id": "120256228605920367",
-      "nome": "[ADS21][IMG][GERAL - PRECO R4]",
-      "grupo": "CJ01",
-      "investido": 0.0,
+      "id": "120258120452710367",
+      "nome": "ADS43 | REMARKETING - PMBA MESES NAO ANOS",
+      "grupo": "CJ03",
+      "investido": 1.02,
       "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
+      "alcance": 125,
+      "impressoes": 165,
       "cliques": 0,
-      "status": "PAUSED"
+      "status": "ACTIVE"
     }
   ],
   "atualizacoes": [
@@ -3481,11 +3326,14 @@
     "2026-11-28T07:10:00-03:00",
     "2026-11-29T07:10:00-03:00",
     "2026-11-30T07:10:00-03:00",
-    "2026-12-01T07:05:00-03:00"
+    "2026-12-01T07:05:00-03:00",
+    "2026-12-02T10:13+00:00",
+    "2026-12-02T07:13-03:00",
+    "2026-12-02T07:13-03:00"
   ],
-  "leitura": "<strong>O custo por venda pela página continua muito alto, já são mais de 3 semanas sem venda nova.</strong> Desde 13/08 investimos R$ 3.205,76 e alcançamos mais de 142 mil pessoas pelo grupo ativo, mas apenas 2 vendas foram confirmadas pela página desde o início, a última em 09/11, um custo médio de R$ 1.602,88 por venda; ontem (30/11) o investimento foi de R$ 35,60, sem venda registrada. O grupo CJ02 é o único ativo e concentra as duas vendas, com destaque para o anúncio [ADS11][VIDEO][GERAL - QUEM JA PASSOU]; o próximo passo é revisar com o Davidson se o registro de compras no site está funcionando corretamente, já que o alcance é bom mas a conversão em venda continua muito baixa.",
+  "leitura": "<strong>Campanha ativa, sem venda pela página registrada nos últimos dias.</strong> Desde 13/08 foram investidos R$ 3235,97 na campanha, com 2 vendas pela página confirmadas pelo pixel (em 29/10 e 09/11) — nenhuma venda nova de lá para cá. O grupo CJ02 (Bahia, público aberto) é quem mais traz pessoas alcançadas e toques no anúncio; dentro dele, o anúncio ADS19 (Soldado - 2500 vagas) é o que mais entrega. Próximo passo: acompanhar o novo grupo que fala com quem já visitou o site antes (CJ03), que começou a rodar nos últimos dias.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-01T07:05:00-03:00"
+  "atualizado_em": "2026-12-02T07:13-03:00"
 }
