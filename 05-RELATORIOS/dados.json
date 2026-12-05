@@ -2578,15 +2578,15 @@
     },
     {
       "data": "2026-12-03",
-      "investido": 29.77,
+      "investido": 29.98,
       "conversas": 0,
-      "alcance": 1949,
-      "impressoes": 3228,
+      "alcance": 1950,
+      "impressoes": 3233,
       "cliques": 34,
       "engajamentos": 79,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 23.02,
+          "investido": 23.04,
           "conversas": 0,
           "alcance": 1648
         },
@@ -2601,17 +2601,40 @@
     },
     {
       "data": "2026-12-04",
-      "investido": 1.71,
+      "investido": 21.64,
       "conversas": 0,
-      "alcance": 151,
-      "impressoes": 196,
-      "cliques": 4,
-      "engajamentos": 8,
+      "alcance": 1818,
+      "impressoes": 2834,
+      "cliques": 26,
+      "engajamentos": 36,
       "campanhas": {
         "CJ02 | Bahia 18-40": {
-          "investido": 1.42,
+          "investido": 17.46,
           "conversas": 0,
-          "alcance": 125
+          "alcance": 1458
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-05",
+      "investido": 2.25,
+      "conversas": 0,
+      "alcance": 203,
+      "impressoes": 250,
+      "cliques": 1,
+      "engajamentos": 6,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 1.71,
+          "conversas": 0,
+          "alcance": 179
         },
         "CJ01 | Bahia 18-40": {
           "investido": 0.0,
@@ -2625,23 +2648,13 @@
   ],
   "grupos": [
     {
-      "id": "120258119597930367",
-      "nome": "CJ03 | Remarketing",
-      "investido": 16.98,
-      "conversas": 0,
-      "alcance": 1334,
-      "impressoes": 1334,
-      "cliques": 6,
-      "status": "ACTIVE"
-    },
-    {
       "id": "120256503276500367",
       "nome": "CJ02 | Bahia 18-40",
-      "investido": 2993.48,
+      "investido": 3011.3,
       "conversas": 2,
-      "alcance": 144212,
-      "impressoes": 415188,
-      "cliques": 3607,
+      "alcance": 144745,
+      "impressoes": 417684,
+      "cliques": 3626,
       "status": "ACTIVE"
     },
     {
@@ -2657,24 +2670,57 @@
   ],
   "anuncios": [
     {
-      "id": "120258120449930367",
-      "nome": "[ADS47][IMG][REMARKETING - CFO - OFICIAL NAO DEIXA PRA DEPOIS][V2]",
-      "grupo": "CJ03",
-      "investido": 1.91,
+      "id": "120258120450320367",
+      "nome": "[ADS40][IMG][PMBA - COMANDANTE CONFIRMOU][V2]",
+      "grupo": "CJ02",
+      "investido": 16.42,
       "conversas": 0,
-      "alcance": 106,
-      "impressoes": 108,
-      "cliques": 0,
+      "alcance": 1347,
+      "impressoes": 2308,
+      "cliques": 25,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "120258120452710367",
+      "nome": "[ADS43][IMG][PMBA - MESES NAO ANOS][V2]",
+      "grupo": "CJ02",
+      "investido": 2.8,
+      "conversas": 0,
+      "alcance": 229,
+      "impressoes": 424,
+      "cliques": 2,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "120258120451770367",
+      "nome": "[ADS41][IMG][SOLDADO - TEM QUE ESTUDAR][V2]",
+      "grupo": "CJ02",
+      "investido": 5.08,
+      "conversas": 0,
+      "alcance": 232,
+      "impressoes": 691,
+      "cliques": 4,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "120258120452040367",
+      "nome": "[ADS42][IMG][CFO - OFICIAL NAO ESPERA][V2]",
+      "grupo": "CJ02",
+      "investido": 34.02,
+      "conversas": 0,
+      "alcance": 2492,
+      "impressoes": 4793,
+      "cliques": 56,
       "status": "ACTIVE"
     },
     {
       "id": "120256503297030367",
       "nome": "[ADS11][VIDEO][GERAL - QUEM JA PASSOU]",
       "grupo": "CJ02",
-      "investido": 645.1,
+      "investido": 645.21,
       "conversas": 1,
       "alcance": 49842,
-      "impressoes": 102631,
+      "impressoes": 102648,
       "cliques": 938,
       "status": "ACTIVE"
     },
@@ -2682,10 +2728,10 @@
       "id": "120256503280940367",
       "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
       "grupo": "CJ02",
-      "investido": 223.03,
+      "investido": 223.28,
       "conversas": 0,
       "alcance": 13557,
-      "impressoes": 30259,
+      "impressoes": 30280,
       "cliques": 231,
       "status": "ACTIVE"
     },
@@ -2693,11 +2739,11 @@
       "id": "120256503311590367",
       "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
       "grupo": "CJ02",
-      "investido": 1485.88,
+      "investido": 1488.03,
       "conversas": 1,
-      "alcance": 85834,
-      "impressoes": 213484,
-      "cliques": 1797,
+      "alcance": 85862,
+      "impressoes": 213896,
+      "cliques": 1799,
       "status": "ACTIVE"
     },
     {
@@ -2767,61 +2813,6 @@
       "status": "ADSET_PAUSED"
     },
     {
-      "id": "120258120448290367",
-      "nome": "[ADS46][IMG][REMARKETING - SOLDADO - FALTA VOCE NA FILA][V2]",
-      "grupo": "CJ03",
-      "investido": 15.07,
-      "conversas": 0,
-      "alcance": 1225,
-      "impressoes": 1226,
-      "cliques": 6,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "120258120450320367",
-      "nome": "[ADS40][IMG][PMBA - COMANDANTE CONFIRMOU][V2]",
-      "grupo": "CJ02",
-      "investido": 11.9,
-      "conversas": 0,
-      "alcance": 1103,
-      "impressoes": 1733,
-      "cliques": 18,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "120258120452710367",
-      "nome": "[ADS43][IMG][PMBA - MESES NAO ANOS][V2]",
-      "grupo": "CJ02",
-      "investido": 2.61,
-      "conversas": 0,
-      "alcance": 220,
-      "impressoes": 397,
-      "cliques": 2,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "120258120451770367",
-      "nome": "[ADS41][IMG][SOLDADO - TEM QUE ESTUDAR][V2]",
-      "grupo": "CJ02",
-      "investido": 4.24,
-      "conversas": 0,
-      "alcance": 215,
-      "impressoes": 548,
-      "cliques": 3,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "120258120452040367",
-      "nome": "[ADS42][IMG][CFO - OFICIAL NAO ESPERA][V2]",
-      "grupo": "CJ02",
-      "investido": 24.26,
-      "conversas": 0,
-      "alcance": 1957,
-      "impressoes": 3492,
-      "cliques": 47,
-      "status": "ACTIVE"
-    },
-    {
       "id": "120258118544420367",
       "nome": "[ADS43][IMG][PMBA - MESES NAO ANOS]",
       "grupo": "CJ02",
@@ -2863,50 +2854,6 @@
       "alcance": 37,
       "impressoes": 39,
       "cliques": 1,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120258119977280367",
-      "nome": "[ADS47][IMG][REMARKETING - CFO - OFICIAL NAO DEIXA PRA DEPOIS]",
-      "grupo": "CJ03",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120258119976590367",
-      "nome": "[ADS46][IMG][REMARKETING - SOLDADO - FALTA VOCE NA FILA]",
-      "grupo": "CJ03",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120258119601110367",
-      "nome": "[ADS45][IMG][REMARKETING - CFO]",
-      "grupo": "CJ03",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120258119599910367",
-      "nome": "[ADS44][IMG][REMARKETING - SOLDADO]",
-      "grupo": "CJ03",
-      "investido": 0.0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
       "status": "PAUSED"
     },
     {
@@ -3719,11 +3666,12 @@
     "2026-12-02T07:13-03:00",
     "2026-12-02T07:13-03:00",
     "2026-12-03T07:10:00-03:00",
-    "2026-12-04T07:11-03:00"
+    "2026-12-04T07:11-03:00",
+    "2026-12-05T07:11-03:00"
   ],
-  "leitura": "<strong>Vendas pela página seguem paradas desde novembro.</strong> Desde 13/08 investimos R$ 3.296,22 e registramos 2 vendas pela página pelo pixel do site, com custo médio de R$ 1.648,11 por venda; ontem (03/12) foram R$ 29,77 investidos e nenhuma venda nova — já são 25 dias sem vendas desde a última, em 09/11. O grupo CJ02 (Bahia, público aberto) concentra as duas vendas, com destaque para o anúncio ADS11 (Quem Já Passou), que teve o menor custo por venda; o próximo passo é revisar com a equipe técnica o registro de compras no site antes de ampliar o investimento.",
+  "leitura": "<strong>Vendas pela página seguem paradas desde novembro.</strong> Desde 13/08 investimos R$ 3.318,66 e registramos 2 vendas pela página pelo pixel do site, com custo médio de R$ 1.659,33 por venda; ontem (04/12) foram R$ 21,64 investidos e nenhuma venda nova — já são 26 dias sem vendas desde a última, em 09/11. O grupo CJ02 (Bahia, público aberto) concentra as duas vendas, com destaque para o anúncio ADS11 (Quem Já Passou), que teve o menor custo por venda; o próximo passo é revisar com a equipe técnica o registro de compras no site antes de ampliar o investimento.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-04T07:11-03:00"
+  "atualizado_em": "2026-12-05T07:11-03:00"
 }
