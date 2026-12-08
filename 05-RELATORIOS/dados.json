@@ -340,7 +340,7 @@
       "data": "2026-08-25",
       "investido": 10.57,
       "conversas": 0,
-      "alcance": 1872,
+      "alcance": 1875,
       "impressoes": 1955,
       "cliques": 17,
       "engajamentos": 24,
@@ -3084,7 +3084,7 @@
       "data": "2026-12-01",
       "investido": 27.16,
       "conversas": 0,
-      "alcance": 3019,
+      "alcance": 2996,
       "impressoes": 4253,
       "cliques": 53,
       "engajamentos": 118,
@@ -3112,7 +3112,7 @@
       "data": "2026-12-02",
       "investido": 31.81,
       "conversas": 0,
-      "alcance": 2942,
+      "alcance": 2897,
       "impressoes": 4402,
       "cliques": 39,
       "engajamentos": 63,
@@ -3140,7 +3140,7 @@
       "data": "2026-12-03",
       "investido": 29.98,
       "conversas": 0,
-      "alcance": 1950,
+      "alcance": 1978,
       "impressoes": 3233,
       "cliques": 34,
       "engajamentos": 79,
@@ -3168,7 +3168,7 @@
       "data": "2026-12-04",
       "investido": 21.68,
       "conversas": 0,
-      "alcance": 1825,
+      "alcance": 1857,
       "impressoes": 2841,
       "cliques": 26,
       "engajamentos": 36,
@@ -3196,7 +3196,7 @@
       "data": "2026-12-05",
       "investido": 24.29,
       "conversas": 0,
-      "alcance": 2153,
+      "alcance": 2156,
       "impressoes": 3072,
       "cliques": 36,
       "engajamentos": 69,
@@ -3224,8 +3224,8 @@
       "data": "2026-12-06",
       "investido": 15.86,
       "conversas": 0,
-      "alcance": 1913,
-      "impressoes": 2326,
+      "alcance": 1907,
+      "impressoes": 2327,
       "cliques": 14,
       "engajamentos": 20,
       "campanhas": {
@@ -3275,6 +3275,34 @@
       },
       "vendas": null,
       "valor_vendido": null
+    },
+    {
+      "data": "2026-12-08",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
     }
   ],
   "grupos": [
@@ -3284,7 +3312,7 @@
       "investido": 3043.08,
       "conversas": 2,
       "alcance": 145921,
-      "impressoes": 422278,
+      "impressoes": 422279,
       "cliques": 3675,
       "status": "ACTIVE"
     },
@@ -3317,7 +3345,7 @@
       "investido": 1489.59,
       "conversas": 1,
       "alcance": 85862,
-      "impressoes": 214140,
+      "impressoes": 214141,
       "cliques": 1801,
       "status": "ACTIVE"
     },
@@ -4376,11 +4404,12 @@
     "2026-12-04T07:11-03:00",
     "2026-12-05T07:11-03:00",
     "2026-12-06T07:10:29-03:00",
-    "2026-12-07T07:10:00-03:00"
+    "2026-12-07T07:10:00-03:00",
+    "2026-12-08T07:12:35-03:00"
   ],
-  "leitura": "<strong>Desde 13/08 já foram R$ 3.356,60 investidos e 2 vendas pela página registradas; ontem (06/12) o investimento foi de R$ 15,86, sem venda nova.</strong> O grupo CJ02 | Bahia 18-40 é o que mais rende, com os anúncios ADS11 (quem já passou) e ADS19 (soldado 2500 vagas) respondendo pelas únicas 2 vendas pela página até agora; o custo por venda continua muito alto (acima de R$ 1.650) e já são mais de 4 semanas sem venda nova, mesmo com toques no anúncio e pessoas alcançadas normais. Próximo passo: revisar com a cliente o registro de compras no site (pixel/checkout) antes de ampliar o investimento.",
+  "leitura": "<strong>O investimento parou ontem.</strong> Desde 13/08 já foram investidos R$ 3.356,60 e registradas 2 vendas pela página, um custo médio de R$ 1.678,30 por venda. Ontem (07/12) não houve investimento nem vendas novas, interrompendo o ritmo dos dias anteriores. O grupo CJ02 | Bahia 18-40 e o anúncio [ADS19][IMG][SOLDADO - 2500 VAGAS] continuam sendo os que mais entregam resultado. Próximo passo: verificar a cobrança da conta para a campanha voltar a rodar normalmente.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-07T07:10:00-03:00"
+  "atualizado_em": "2026-12-08T07:12:35-03:00"
 }
