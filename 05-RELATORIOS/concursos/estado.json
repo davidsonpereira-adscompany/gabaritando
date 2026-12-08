@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-21",
+  "atualizado_em": "2026-12-08",
   "concursos": {
     "pmba_soldado_cfo": {
       "nome": "PMBA — Soldado (2.500 vagas) e CFO (200 vagas)",
@@ -25,7 +25,7 @@
       "prova": "2026-12-06 (Salvador; objetiva de manhã, discursiva à tarde) — mantida para Escrivão e Investigador; para Delegado, data suspensa por liminar (ver abaixo)",
       "gabarito_preliminar": "2026-12-07",
       "situacao_delegado": "A liminar que suspendia o certame de Delegado foi, por sua vez, suspensa em seus efeitos pelo presidente do TJ-BA (Des. José Edivaldo Rocha Rotondano), a pedido do Estado da Bahia, até nova deliberação do tribunal sobre o mérito. Com isso, o concurso de Delegado volta a tramitar normalmente: convocação para as provas prevista para 24/11/2026 e prova mantida em 06/12/2026. A decisão sobre o mérito da ação popular (retificação do edital, inclusão de prova oral) ainda não foi julgada pelo TJ-BA. Escrivão e Investigador não foram afetados em nenhum momento.",
-      "ultima_novidade": "19-20/11/2026 — Presidente do TJ-BA suspende os efeitos da liminar que travava o concurso de Delegado da PC-BA (pedido do Estado); concurso de Delegado volta a tramitar normalmente, com convocação prevista para 24/11 e prova mantida em 06/12, enquanto o mérito ainda será julgado.",
+      "ultima_novidade": "06-07/12/2026 — Prova objetiva e discursiva da PC-BA aplicada normalmente em Salvador no domingo (06/12), incluindo o cargo de Delegado, sem notícia de nova suspensão judicial; mérito da ação popular sobre o edital de Delegado ainda não foi julgado pelo TJ-BA. Gabarito preliminar previsto para 07/12 no portal do Instituto AOCP (publicação não confirmada por fontes independentes até o momento).",
       "fontes": [
         "https://blog.grancursosonline.com.br/concurso-pc-ba/",
         "https://concursos.estrategia.com/portal/concurso-pc-ba-2026-cronograma-completo/",
@@ -35,7 +35,9 @@
         "https://blog.grancursosonline.com.br/concurso-delegado-ba-suspenso-2026/",
         "https://cj.estrategia.com/portal/concurso-delegado-ba-2026-tjba-suspende-liminar/",
         "https://ceisc.com.br/blog/post/concurso-pc-ba-tribunal-de-justica-do-estado-suspende-liminar-e-mantem-prova-para-delegado",
-        "https://blog.grancursosonline.com.br/concurso-pc-ba-delegado-nao-esta-mais-suspenso-2026/"
+        "https://blog.grancursosonline.com.br/concurso-pc-ba-delegado-nao-esta-mais-suspenso-2026/",
+        "https://magistrarcursos.com.br/blog/concurso-delegado-pc-ba-veja-horarios-e-orientacoes-para-a-prova-de-domingo-6/",
+        "https://cj.estrategia.com/portal/concurso-pc-ba-2026-gabarito-extraoficial-delegado/"
       ]
     },
     "pmba_sargento_cfs": {
@@ -69,6 +71,20 @@
       "tipo": "forte",
       "resumo": "Presidente do TJ-BA suspende os efeitos da liminar que travava o concurso de Delegado da PC-BA, a pedido do Estado; concurso de Delegado volta a tramitar normalmente, com convocação prevista para 24/11 e prova mantida em 06/12.",
       "fonte": "https://cj.estrategia.com/portal/concurso-delegado-ba-2026-tjba-suspende-liminar/"
+    },
+    {
+      "data": "2026-12-08",
+      "concurso": "pcba",
+      "tipo": "fraca",
+      "resumo": "Prova objetiva e discursiva da PC-BA (Investigador, Escrivão e Delegado) foi aplicada normalmente em Salvador no domingo 06/12, sem nova suspensão judicial; mérito da ação popular sobre o edital de Delegado continua sem julgamento pelo TJ-BA; gabarito preliminar previsto para 07/12 no site do Instituto AOCP ainda sem confirmação por fonte independente.",
+      "fonte": "https://magistrarcursos.com.br/blog/concurso-delegado-pc-ba-veja-horarios-e-orientacoes-para-a-prova-de-domingo-6/"
+    },
+    {
+      "data": "2026-12-08",
+      "concurso": "pmba_soldado_cfo",
+      "tipo": "fraca",
+      "resumo": "Buscas de hoje repetem informação contraditória sobre a banca de Soldado/CFO: a AOCP contratada em 2026 é confirmada apenas para o concurso de Saúde da PM/CBM; para Soldado e CFO, fontes mais recentes (Estratégia Concursos) seguem dizendo que a empresa organizadora está em fase de contratação, sem edital nem banca definida.",
+      "fonte": "https://www.estrategiaconcursos.com.br/blog/concursos-pm-cbm-ba-saude-banca-contratada/"
     }
   ]
 }
