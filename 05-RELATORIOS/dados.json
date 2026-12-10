@@ -3331,6 +3331,34 @@
       },
       "vendas": null,
       "valor_vendido": null
+    },
+    {
+      "data": "2026-12-10",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ03 | Remarketing": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
     }
   ],
   "grupos": [
@@ -4434,11 +4462,12 @@
     "2026-12-06T07:10:29-03:00",
     "2026-12-07T07:10:00-03:00",
     "2026-12-08T07:12:35-03:00",
-    "2026-12-09T07:12-03:00"
+    "2026-12-09T07:12-03:00",
+    "2026-12-10T07:10:00-03:00"
   ],
-  "leitura": "<strong>O investimento continua zerado desde 07/12.</strong> Desde 13/08 já foram investidos R$ 3.356,60 na campanha e registradas 2 vendas pela página, um custo médio de R$ 1.678,30 por venda. Ontem (08/12), assim como no dia anterior, não houve nenhum investimento nem venda nova — já são dois dias seguidos de campanha parada. O grupo CJ02 | Bahia 18-40 e o anúncio [ADS19][IMG][SOLDADO - 2500 VAGAS] continuam sendo os que mais entregam resultado histórico. Próximo passo: verificar com urgência a forma de pagamento e o status de cobrança da conta de anúncios junto ao Meta.",
+  "leitura": "<strong>O investimento está zerado há três dias.</strong> Desde 13/08 já foram investidos R$ 3.356,60 na campanha, com 2 vendas pela página registradas e custo médio de R$ 1.678,30 por venda — o grupo CJ02 | Bahia 18-40 e o anúncio [ADS19][IMG][SOLDADO - 2500 VAGAS] continuam sendo os que mais entregam resultado histórico. Próximo passo: verificar com urgência a forma de pagamento e o status de cobrança da conta de anúncios junto ao Meta, já que nem ontem (09/12) nem hoje houve registro de investimento.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-09T07:12-03:00"
+  "atualizado_em": "2026-12-10T07:10:00-03:00"
 }
