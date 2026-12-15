@@ -2851,6 +2851,29 @@
       },
       "vendas": null,
       "valor_vendido": null
+    },
+    {
+      "data": "2026-12-15",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
     }
   ],
   "grupos": [
@@ -3890,7 +3913,6 @@
     }
   ],
   "atualizacoes": [
-    "2026-10-14T21:50:00-03:00",
     "2026-10-15T07:10:00-03:00",
     "2026-10-16T07:05:00-03:00",
     "2026-10-17T07:10:00-03:00",
@@ -3949,11 +3971,12 @@
     "2026-12-11T07:10:00-03:00",
     "2026-12-12T07:05:00-03:00",
     "2026-12-13T07:03:00-03:00",
-    "2026-12-14T07:03:00-03:00"
+    "2026-12-14T07:03:00-03:00",
+    "2026-12-15T07:03:00-03:00"
   ],
-  "leitura": "<strong>A campanha está parada desde o dia 07/12 por pendência de pagamento na conta de anúncios.</strong> Desde o início, em 13/08, foram investidos R$ 3.356,60 e registradas 2 vendas pela página, a última em 09/11, com custo por venda de R$ 1.678,30. O grupo CJ02 é quem traz resultado e o anúncio [ADS11][VIDEO][GERAL - QUEM JA PASSOU] tem o melhor custo por venda (R$ 646,35); o próximo passo é regularizar a forma de pagamento junto ao Meta para a campanha voltar a circular.",
+  "leitura": "<strong>A campanha segue totalmente parada desde 07/12, sem investimento ontem (14/12) nem hoje até o momento.</strong> Desde o início, em 13/08, já foram investidos R$ 3.356,60 ao todo, com apenas 2 vendas pela página registradas pelo pixel, e o grupo CJ02 com o anúncio [ADS19][IMG][SOLDADO - 2500 VAGAS] seguem sendo os que mais renderam. Próximo passo: regularizar a forma de pagamento da conta junto ao Meta para a campanha voltar a circular o quanto antes.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-14T07:03:00-03:00"
+  "atualizado_em": "2026-12-15T07:03:00-03:00"
 }
