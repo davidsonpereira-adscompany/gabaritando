@@ -2897,6 +2897,29 @@
       },
       "vendas": null,
       "valor_vendido": null
+    },
+    {
+      "data": "2026-12-17",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
     }
   ],
   "grupos": [
@@ -2919,6 +2942,16 @@
       "impressoes": 55744,
       "cliques": 508,
       "status": "PAUSED"
+    },
+    {
+      "id": "120258119597930367",
+      "nome": "CJ03 | Remarketing checkout 180d",
+      "investido": 27.76,
+      "conversas": 0,
+      "alcance": 2224,
+      "impressoes": 2298,
+      "cliques": 10,
+      "status": "ACTIVE"
     }
   ],
   "anuncios": [
@@ -2987,6 +3020,28 @@
       "impressoes": 230,
       "cliques": 3,
       "status": "ADSET_PAUSED"
+    },
+    {
+      "id": "120258120449930367",
+      "nome": "[ADS47][IMG][REMARKETING - CFO - OFICIAL NAO DEIXA PRA DEPOIS][V2]",
+      "grupo": "CJ03",
+      "investido": 2.26,
+      "conversas": 0,
+      "alcance": 123,
+      "impressoes": 126,
+      "cliques": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "120258120448290367",
+      "nome": "[ADS46][IMG][REMARKETING - SOLDADO - FALTA VOCE NA FILA][V2]",
+      "grupo": "CJ03",
+      "investido": 25.5,
+      "conversas": 0,
+      "alcance": 2110,
+      "impressoes": 2172,
+      "cliques": 10,
+      "status": "ACTIVE"
     },
     {
       "id": "120258120450320367",
@@ -3074,6 +3129,50 @@
       "alcance": 37,
       "impressoes": 39,
       "cliques": 1,
+      "status": "PAUSED"
+    },
+    {
+      "id": "120258119977280367",
+      "nome": "[ADS47][IMG][REMARKETING - CFO - OFICIAL NAO DEIXA PRA DEPOIS]",
+      "grupo": "CJ03",
+      "investido": 0.0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "status": "PAUSED"
+    },
+    {
+      "id": "120258119976590367",
+      "nome": "[ADS46][IMG][REMARKETING - SOLDADO - FALTA VOCE NA FILA]",
+      "grupo": "CJ03",
+      "investido": 0.0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "status": "PAUSED"
+    },
+    {
+      "id": "120258119601110367",
+      "nome": "[ADS45][IMG][REMARKETING - CFO]",
+      "grupo": "CJ03",
+      "investido": 0.0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "status": "PAUSED"
+    },
+    {
+      "id": "120258119599910367",
+      "nome": "[ADS44][IMG][REMARKETING - SOLDADO]",
+      "grupo": "CJ03",
+      "investido": 0.0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
       "status": "PAUSED"
     },
     {
@@ -3870,7 +3969,6 @@
     }
   ],
   "atualizacoes": [
-    "2026-10-17T07:10:00-03:00",
     "2026-10-18T07:08:15-03:00",
     "2026-10-19T07:10:00-03:00",
     "2026-10-20T07:05:00-03:00",
@@ -3929,11 +4027,12 @@
     "2026-12-14T07:03:00-03:00",
     "2026-12-15T07:03:00-03:00",
     "2026-12-16T10:14+00:00",
-    "2026-12-16T07:15-03:00"
+    "2026-12-16T07:15-03:00",
+    "2026-12-17T07:05:00-03:00"
   ],
-  "leitura": "<strong>A campanha segue totalmente parada desde 07/12, sem investimento ontem (15/12) nem hoje até o momento.</strong> Desde o início, em 13/08, já foram investidos R$ 3.356,60 ao todo, com apenas 2 vendas pela página registradas pelo pixel; o grupo CJ02 e o anúncio [ADS19][IMG][SOLDADO - 2500 VAGAS] seguem sendo os que mais renderam. Próximo passo: regularizar com urgência a forma de pagamento da conta de anúncios junto ao Meta para a campanha voltar a circular.",
+  "leitura": "<strong>A campanha segue parada há 10 dias por pendência de pagamento no Meta.</strong> Desde o início, em 13/08, foram investidos R$ 3.356,60, com 2 vendas pela página confirmadas pelo pixel (custo médio de R$ 1.678,30 por venda); ontem (16/12) não houve investimento nem venda. O grupo CJ02 concentra as duas vendas, com destaque para o anúncio em vídeo “Quem já passou” (venda mais barata, R$ 646,35) — o próximo passo é regularizar a forma de pagamento da conta junto ao Meta para a campanha voltar a circular.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-16T07:15-03:00"
+  "atualizado_em": "2026-12-17T07:05:00-03:00"
 }
