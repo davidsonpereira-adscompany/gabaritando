@@ -2943,6 +2943,52 @@
       },
       "vendas": null,
       "valor_vendido": null
+    },
+    {
+      "data": "2026-12-19",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-20",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
     }
   ],
   "grupos": [
@@ -2965,16 +3011,6 @@
       "impressoes": 55744,
       "cliques": 508,
       "status": "PAUSED"
-    },
-    {
-      "id": "120258119597930367",
-      "nome": "CJ03 | Remarketing checkout",
-      "investido": 27.76,
-      "conversas": 0,
-      "alcance": 2224,
-      "impressoes": 2298,
-      "cliques": 10,
-      "status": "ACTIVE"
     }
   ],
   "anuncios": [
@@ -3100,17 +3136,6 @@
       "status": "PAUSED"
     },
     {
-      "id": "120258120448290367",
-      "nome": "[ADS46][IMG][REMARKETING - SOLDADO - FALTA VOCE NA FILA][V2]",
-      "grupo": "CJ03 | Remarketing checkout",
-      "investido": 25.5,
-      "conversas": 0,
-      "alcance": 2110,
-      "impressoes": 2172,
-      "cliques": 10,
-      "status": "ACTIVE"
-    },
-    {
       "id": "120256228484200367",
       "nome": "[ADS18][IMG][GERAL - EDITAIS SAINDO]",
       "grupo": "CJ01 | Bahia 18-40",
@@ -3141,17 +3166,6 @@
       "alcance": 243,
       "impressoes": 451,
       "cliques": 4,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "120258120449930367",
-      "nome": "[ADS47][IMG][REMARKETING - CFO - OFICIAL NAO DEIXA PRA DEPOIS][V2]",
-      "grupo": "CJ03 | Remarketing checkout",
-      "investido": 2.26,
-      "conversas": 0,
-      "alcance": 123,
-      "impressoes": 126,
-      "cliques": 0,
       "status": "ACTIVE"
     },
     {
@@ -3244,7 +3258,6 @@
     }
   ],
   "atualizacoes": [
-    "2026-10-19T07:10:00-03:00",
     "2026-10-20T07:05:00-03:00",
     "2026-10-21T07:08:00-03:00",
     "2026-10-22T07:10-03:00",
@@ -3303,11 +3316,12 @@
     "2026-12-16T10:14+00:00",
     "2026-12-16T07:15-03:00",
     "2026-12-17T07:05:00-03:00",
-    "2026-12-18T07:05:00-03:00"
+    "2026-12-18T07:05:00-03:00",
+    "2026-12-20T07:10:00-03:00"
   ],
-  "leitura": "<strong>Desde 13/08, a campanha já investiu R$ 3.356,60 e trouxe 2 vendas pela página, mas está parada há 11 dias por pendência de pagamento na conta de anúncios.</strong> O anúncio [ADS19][IMG][SOLDADO - 2500 VAGAS], no grupo CJ02 | Bahia 18-40, foi o que mais rendeu, com R$ 1.489,59 investidos e 1 venda registrada; o grupo CJ02 também teve outra venda pelo anúncio [ADS11][VIDEO][GERAL - QUEM JA PASSOU]. Próximo passo: regularizar com urgência a forma de pagamento junto ao Meta para a campanha voltar a circular, já que o custo por venda está muito acima do esperado.",
+  "leitura": "<strong>A campanha segue parada há 13 dias por pendência de pagamento na conta.</strong> Desde o início, em 13/08, foram investidos R$ 3.356,60 e registradas 2 vendas pela página, com custo médio de R$ 1.678,30 por venda; ontem não houve investimento, como nos dias anteriores. O grupo CJ02 e o anúncio “[ADS11][VIDEO][GERAL - QUEM JA PASSOU]” seguem sendo os que mais renderam, com uma venda a R$ 646,35. Próximo passo: regularizar a forma de pagamento junto ao Meta para a campanha voltar a rodar.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-18T07:05:00-03:00"
+  "atualizado_em": "2026-12-20T07:10:00-03:00"
 }
