@@ -3012,6 +3012,29 @@
       },
       "vendas": null,
       "valor_vendido": null
+    },
+    {
+      "data": "2026-12-22",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "CJ02 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "CJ01 | Bahia 18-40": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
     }
   ],
   "grupos": [
@@ -3048,37 +3071,37 @@
   ],
   "anuncios": [
     {
-      "id": "120256232038120367",
-      "nome": "[ADS03][VIDEO][GERAL - DEPOIMENTO ALUNO]",
-      "grupo": "CJ01 | Bahia 18-40",
-      "investido": 2.12,
-      "conversas": 0,
-      "alcance": 227,
-      "impressoes": 233,
-      "cliques": 5,
-      "status": "ADSET_PAUSED"
+      "id": "120256503311590367",
+      "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 1489.59,
+      "conversas": 1,
+      "alcance": 85862,
+      "impressoes": 214141,
+      "cliques": 1801,
+      "status": "ACTIVE"
     },
     {
-      "id": "120256232036610367",
-      "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
-      "grupo": "CJ01 | Bahia 18-40",
-      "investido": 2.21,
-      "conversas": 0,
-      "alcance": 246,
-      "impressoes": 283,
-      "cliques": 2,
-      "status": "ADSET_PAUSED"
+      "id": "120256503297030367",
+      "nome": "[ADS11][VIDEO][GERAL - QUEM JA PASSOU]",
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 646.35,
+      "conversas": 1,
+      "alcance": 49855,
+      "impressoes": 102738,
+      "cliques": 938,
+      "status": "ACTIVE"
     },
     {
-      "id": "120256232035470367",
+      "id": "120256503280010367",
       "nome": "[ADS01][VIDEO][PCBA - EDITAL JA SAIU]",
-      "grupo": "CJ01 | Bahia 18-40",
-      "investido": 0.73,
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 331.06,
       "conversas": 0,
-      "alcance": 61,
-      "impressoes": 68,
-      "cliques": 0,
-      "status": "ADSET_PAUSED"
+      "alcance": 17641,
+      "impressoes": 34147,
+      "cliques": 372,
+      "status": "PAUSED"
     },
     {
       "id": "120256228490750367",
@@ -3092,47 +3115,47 @@
       "status": "ADSET_PAUSED"
     },
     {
-      "id": "120256228484200367",
-      "nome": "[ADS18][IMG][GERAL - EDITAIS SAINDO]",
-      "grupo": "CJ01 | Bahia 18-40",
-      "investido": 9.88,
+      "id": "120256503280940367",
+      "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 223.8,
       "conversas": 0,
-      "alcance": 3106,
-      "impressoes": 3288,
-      "cliques": 23,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120256228434010367",
-      "nome": "[ADS17][IMG][PCBA - 500 VAGAS]",
-      "grupo": "CJ01 | Bahia 18-40",
-      "investido": 1.93,
-      "conversas": 0,
-      "alcance": 207,
-      "impressoes": 230,
-      "cliques": 3,
-      "status": "ADSET_PAUSED"
-    },
-    {
-      "id": "120258120449930367",
-      "nome": "[ADS47][IMG][REMARKETING - CFO - OFICIAL NAO DEIXA PRA DEPOIS][V2]",
-      "grupo": "[CJ03][REMARKETING][CHECKOUT SEM COMPRA 180D][COMPRA]",
-      "investido": 2.26,
-      "conversas": 0,
-      "alcance": 123,
-      "impressoes": 126,
-      "cliques": 0,
+      "alcance": 13561,
+      "impressoes": 30318,
+      "cliques": 231,
       "status": "ACTIVE"
     },
     {
-      "id": "120258120448290367",
-      "nome": "[ADS46][IMG][REMARKETING - SOLDADO - FALTA VOCE NA FILA][V2]",
-      "grupo": "[CJ03][REMARKETING][CHECKOUT SEM COMPRA 180D][COMPRA]",
-      "investido": 25.5,
+      "id": "120256503287440367",
+      "nome": "[ADS03][VIDEO][GERAL - DEPOIMENTO ALUNO]",
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 145.95,
       "conversas": 0,
-      "alcance": 2110,
-      "impressoes": 2172,
-      "cliques": 10,
+      "alcance": 7589,
+      "impressoes": 15277,
+      "cliques": 123,
+      "status": "PAUSED"
+    },
+    {
+      "id": "120256503310280367",
+      "nome": "[ADS18][IMG][GERAL - EDITAIS SAINDO]",
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 57.01,
+      "conversas": 0,
+      "alcance": 6121,
+      "impressoes": 7408,
+      "cliques": 48,
+      "status": "PAUSED"
+    },
+    {
+      "id": "120258120452040367",
+      "nome": "[ADS42][IMG][CFO - OFICIAL NAO ESPERA][V2]",
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 40.69,
+      "conversas": 0,
+      "alcance": 2906,
+      "impressoes": 5704,
+      "cliques": 67,
       "status": "ACTIVE"
     },
     {
@@ -3147,15 +3170,48 @@
       "status": "ACTIVE"
     },
     {
-      "id": "120258120452710367",
-      "nome": "[ADS43][IMG][PMBA - MESES NAO ANOS][V2]",
+      "id": "120257473857810367",
+      "nome": "[ADS39][IMG][PCBA - RETA FINAL]",
       "grupo": "CJ02 | Bahia 18-40",
-      "investido": 3.02,
+      "investido": 35.2,
       "conversas": 0,
-      "alcance": 243,
-      "impressoes": 451,
-      "cliques": 4,
+      "alcance": 2488,
+      "impressoes": 3835,
+      "cliques": 18,
+      "status": "PAUSED"
+    },
+    {
+      "id": "120256503309120367",
+      "nome": "[ADS17][IMG][PCBA - 500 VAGAS]",
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 26.36,
+      "conversas": 0,
+      "alcance": 1305,
+      "impressoes": 1803,
+      "cliques": 9,
+      "status": "PAUSED"
+    },
+    {
+      "id": "120258120448290367",
+      "nome": "[ADS46][IMG][REMARKETING - SOLDADO - FALTA VOCE NA FILA][V2]",
+      "grupo": "CJ03 | Remarketing checkout sem compra 180d",
+      "investido": 25.5,
+      "conversas": 0,
+      "alcance": 2110,
+      "impressoes": 2172,
+      "cliques": 10,
       "status": "ACTIVE"
+    },
+    {
+      "id": "120256228484200367",
+      "nome": "[ADS18][IMG][GERAL - EDITAIS SAINDO]",
+      "grupo": "CJ01 | Bahia 18-40",
+      "investido": 9.88,
+      "conversas": 0,
+      "alcance": 3106,
+      "impressoes": 3288,
+      "cliques": 23,
+      "status": "ADSET_PAUSED"
     },
     {
       "id": "120258120451770367",
@@ -3169,26 +3225,70 @@
       "status": "ACTIVE"
     },
     {
-      "id": "120258120452040367",
-      "nome": "[ADS42][IMG][CFO - OFICIAL NAO ESPERA][V2]",
+      "id": "120258120452710367",
+      "nome": "[ADS43][IMG][PMBA - MESES NAO ANOS][V2]",
       "grupo": "CJ02 | Bahia 18-40",
-      "investido": 40.69,
+      "investido": 3.02,
       "conversas": 0,
-      "alcance": 2906,
-      "impressoes": 5704,
-      "cliques": 67,
+      "alcance": 243,
+      "impressoes": 451,
+      "cliques": 4,
       "status": "ACTIVE"
     },
     {
-      "id": "120258118544420367",
-      "nome": "[ADS43][IMG][PMBA - MESES NAO ANOS]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 0.01,
+      "id": "120258120449930367",
+      "nome": "[ADS47][IMG][REMARKETING - CFO - OFICIAL NAO DEIXA PRA DEPOIS][V2]",
+      "grupo": "CJ03 | Remarketing checkout sem compra 180d",
+      "investido": 2.26,
       "conversas": 0,
-      "alcance": 2,
-      "impressoes": 2,
+      "alcance": 123,
+      "impressoes": 126,
       "cliques": 0,
-      "status": "PAUSED"
+      "status": "ACTIVE"
+    },
+    {
+      "id": "120256232036610367",
+      "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
+      "grupo": "CJ01 | Bahia 18-40",
+      "investido": 2.21,
+      "conversas": 0,
+      "alcance": 246,
+      "impressoes": 283,
+      "cliques": 2,
+      "status": "ADSET_PAUSED"
+    },
+    {
+      "id": "120256232038120367",
+      "nome": "[ADS03][VIDEO][GERAL - DEPOIMENTO ALUNO]",
+      "grupo": "CJ01 | Bahia 18-40",
+      "investido": 2.12,
+      "conversas": 0,
+      "alcance": 227,
+      "impressoes": 233,
+      "cliques": 5,
+      "status": "ADSET_PAUSED"
+    },
+    {
+      "id": "120256228434010367",
+      "nome": "[ADS17][IMG][PCBA - 500 VAGAS]",
+      "grupo": "CJ01 | Bahia 18-40",
+      "investido": 1.93,
+      "conversas": 0,
+      "alcance": 207,
+      "impressoes": 230,
+      "cliques": 3,
+      "status": "ADSET_PAUSED"
+    },
+    {
+      "id": "120256232035470367",
+      "nome": "[ADS01][VIDEO][PCBA - EDITAL JA SAIU]",
+      "grupo": "CJ01 | Bahia 18-40",
+      "investido": 0.73,
+      "conversas": 0,
+      "alcance": 61,
+      "impressoes": 68,
+      "cliques": 0,
+      "status": "ADSET_PAUSED"
     },
     {
       "id": "120258118541780367",
@@ -3198,17 +3298,6 @@
       "conversas": 0,
       "alcance": 115,
       "impressoes": 130,
-      "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120258118540560367",
-      "nome": "[ADS41][IMG][SOLDADO - TEM QUE ESTUDAR]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 0.02,
-      "conversas": 0,
-      "alcance": 3,
-      "impressoes": 3,
       "cliques": 0,
       "status": "PAUSED"
     },
@@ -3224,9 +3313,31 @@
       "status": "PAUSED"
     },
     {
+      "id": "120258118540560367",
+      "nome": "[ADS41][IMG][SOLDADO - TEM QUE ESTUDAR]",
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 0.02,
+      "conversas": 0,
+      "alcance": 3,
+      "impressoes": 3,
+      "cliques": 0,
+      "status": "PAUSED"
+    },
+    {
+      "id": "120258118544420367",
+      "nome": "[ADS43][IMG][PMBA - MESES NAO ANOS]",
+      "grupo": "CJ02 | Bahia 18-40",
+      "investido": 0.01,
+      "conversas": 0,
+      "alcance": 2,
+      "impressoes": 2,
+      "cliques": 0,
+      "status": "PAUSED"
+    },
+    {
       "id": "120258119977280367",
       "nome": "[ADS47][IMG][REMARKETING - CFO - OFICIAL NAO DEIXA PRA DEPOIS]",
-      "grupo": "[CJ03][REMARKETING][CHECKOUT SEM COMPRA 180D][COMPRA]",
+      "grupo": "CJ03 | Remarketing checkout sem compra 180d",
       "investido": 0.0,
       "conversas": 0,
       "alcance": 0,
@@ -3237,7 +3348,7 @@
     {
       "id": "120258119976590367",
       "nome": "[ADS46][IMG][REMARKETING - SOLDADO - FALTA VOCE NA FILA]",
-      "grupo": "[CJ03][REMARKETING][CHECKOUT SEM COMPRA 180D][COMPRA]",
+      "grupo": "CJ03 | Remarketing checkout sem compra 180d",
       "investido": 0.0,
       "conversas": 0,
       "alcance": 0,
@@ -3248,7 +3359,7 @@
     {
       "id": "120258119601110367",
       "nome": "[ADS45][IMG][REMARKETING - CFO]",
-      "grupo": "[CJ03][REMARKETING][CHECKOUT SEM COMPRA 180D][COMPRA]",
+      "grupo": "CJ03 | Remarketing checkout sem compra 180d",
       "investido": 0.0,
       "conversas": 0,
       "alcance": 0,
@@ -3259,56 +3370,12 @@
     {
       "id": "120258119599910367",
       "nome": "[ADS44][IMG][REMARKETING - SOLDADO]",
-      "grupo": "[CJ03][REMARKETING][CHECKOUT SEM COMPRA 180D][COMPRA]",
+      "grupo": "CJ03 | Remarketing checkout sem compra 180d",
       "investido": 0.0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
       "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120257473857810367",
-      "nome": "[ADS39][IMG][PCBA - RETA FINAL]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 35.2,
-      "conversas": 0,
-      "alcance": 2488,
-      "impressoes": 3835,
-      "cliques": 18,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503280010367",
-      "nome": "[ADS01][VIDEO][PCBA - EDITAL JA SAIU]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 331.06,
-      "conversas": 0,
-      "alcance": 17641,
-      "impressoes": 34147,
-      "cliques": 372,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503309120367",
-      "nome": "[ADS17][IMG][PCBA - 500 VAGAS]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 26.36,
-      "conversas": 0,
-      "alcance": 1305,
-      "impressoes": 1803,
-      "cliques": 9,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503287440367",
-      "nome": "[ADS03][VIDEO][GERAL - DEPOIMENTO ALUNO]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 145.95,
-      "conversas": 0,
-      "alcance": 7589,
-      "impressoes": 15277,
-      "cliques": 123,
       "status": "PAUSED"
     },
     {
@@ -3320,28 +3387,6 @@
       "alcance": 0,
       "impressoes": 0,
       "cliques": 0,
-      "status": "PAUSED"
-    },
-    {
-      "id": "120256503297030367",
-      "nome": "[ADS11][VIDEO][GERAL - QUEM JA PASSOU]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 646.35,
-      "conversas": 1,
-      "alcance": 49855,
-      "impressoes": 102738,
-      "cliques": 938,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "120256503310280367",
-      "nome": "[ADS18][IMG][GERAL - EDITAIS SAINDO]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 57.01,
-      "conversas": 0,
-      "alcance": 6121,
-      "impressoes": 7408,
-      "cliques": 48,
       "status": "PAUSED"
     },
     {
@@ -3475,17 +3520,6 @@
       "impressoes": 0,
       "cliques": 0,
       "status": "PAUSED"
-    },
-    {
-      "id": "120256503280940367",
-      "nome": "[ADS02][VIDEO][GERAL - TODO MUNDO QUER SER POLICIAL]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 223.8,
-      "conversas": 0,
-      "alcance": 13561,
-      "impressoes": 30318,
-      "cliques": 231,
-      "status": "ACTIVE"
     },
     {
       "id": "120256503302820367",
@@ -3684,17 +3718,6 @@
       "impressoes": 0,
       "cliques": 0,
       "status": "PAUSED"
-    },
-    {
-      "id": "120256503311590367",
-      "nome": "[ADS19][IMG][SOLDADO - 2500 VAGAS]",
-      "grupo": "CJ02 | Bahia 18-40",
-      "investido": 1489.59,
-      "conversas": 1,
-      "alcance": 85862,
-      "impressoes": 214141,
-      "cliques": 1801,
-      "status": "ACTIVE"
     },
     {
       "id": "120256503340290367",
@@ -4061,7 +4084,6 @@
     }
   ],
   "atualizacoes": [
-    "2026-10-21T07:08:00-03:00",
     "2026-10-22T07:10-03:00",
     "2026-10-23T07:10:00-03:00",
     "2026-10-24T07:10:00-03:00",
@@ -4120,11 +4142,12 @@
     "2026-12-17T07:05:00-03:00",
     "2026-12-18T07:05:00-03:00",
     "2026-12-20T07:10:00-03:00",
-    "2026-12-21T07:12:23-03:00"
+    "2026-12-21T07:12:23-03:00",
+    "2026-12-22T07:08:53-03:00"
   ],
-  "leitura": "<strong>A campanha está parada desde 07/12 por pendência na forma de pagamento da conta de anúncios.</strong> Ontem (20/12) e em todos os dias deste mês desde o dia 07, não houve nenhum investimento nem toques no anúncio. Desde o início, em 13/08, foram investidos R$ 3.356,60 e registradas 2 vendas pela página, custo por venda de R$ 1.678,30 — as duas vendas vieram do grupo CJ02 | Bahia 18-40, sendo o anúncio [ADS11][VIDEO][GERAL - QUEM JA PASSOU] o de melhor custo por venda. Próximo passo: regularizar com urgência a forma de pagamento da conta junto ao Meta para a campanha voltar a circular.",
+  "leitura": "<strong>A campanha segue parada desde 07/12 por pendência na forma de pagamento da conta de anúncios — já são 15 dias sem nenhum investimento, incluindo ontem (21/12).</strong> Desde o início, em 13/08, foram investidos R$ 3.356,60 com 2 vendas pela página registradas, custo por venda de R$ 1.678,30; as duas vendas vieram do grupo CJ02 | Bahia 18-40, com o anúncio [ADS11][VIDEO][GERAL - QUEM JA PASSOU] no melhor custo por venda. Próximo passo: regularizar com urgência a forma de pagamento da conta junto ao Meta para a campanha voltar a circular.",
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-21T07:12:23-03:00"
+  "atualizado_em": "2026-12-22T07:08:53-03:00"
 }
