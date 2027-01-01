@@ -1,18 +1,19 @@
 {
-  "atualizado_em": "2026-12-09",
+  "atualizado_em": "2027-01-01",
   "concursos": {
     "pmba_soldado_cfo": {
       "nome": "PMBA — Soldado (2.500 vagas) e CFO (200 vagas)",
       "edital_publicado": false,
-      "banca": "a definir",
-      "previsao_edital": "até dezembro de 2026 (comandante-geral reafirmou em 28/10)",
-      "previsao_provas": "início de 2027",
+      "banca": "a definir (processo de contratação em andamento)",
+      "previsao_edital": "até março de 2027 (comandante-geral, 30/12/2026 — prazo anterior de dezembro/2026 não foi cumprido)",
+      "previsao_provas": "início de 2027 (sem data oficial)",
       "inscricoes": null,
-      "ultima_novidade": "28/10/2026 — comandante-geral da PMBA reafirmou que os editais de Soldado e CFO devem ser publicados até dezembro de 2026, com a Saeb já nos preparativos; banca ainda não definida.",
+      "ultima_novidade": "01/01/2027 — O prazo de dezembro/2026 citado pelo comandante-geral para o edital de Soldado/CFO se esgotou sem publicação. Em 30/12/2026 (JC Concursos), o próprio comandante passou a citar março de 2027 como novo prazo; banca organizadora segue em processo de contratação, sem edital no Diário Oficial.",
       "fontes": [
         "https://noticias.focusconcursos.com.br/noticias/pm-bahia-refora-concurso-para-2026-e-confirma-edital-no-segundo-semestre-nova-declarao-aumenta-expectativa",
         "https://blog.grancursosonline.com.br/concurso-pm-ba/",
-        "https://folha.qconcursos.com/n/concurso-pm-ba-2026-prazo-de-edital-e-provas"
+        "https://folha.qconcursos.com/n/concurso-pm-ba-2026-prazo-de-edital-e-provas",
+        "https://jcconcursos.com.br/noticia/concursos/concurso-pm-ba-edital-para-2700-vagas-ate-marco-segundo-comandante-147388"
       ]
     },
     "pcba": {
@@ -102,6 +103,13 @@
       "tipo": "fraca",
       "resumo": "Buscas de hoje não trouxeram nenhuma notícia posterior a 29/10/2026 sobre PMBA Soldado/CFO; situação permanece igual — comandante-geral prevê edital até dezembro de 2026, banca ainda não anunciada oficialmente, nenhuma publicação no Diário Oficial encontrada.",
       "fonte": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-ba-banca-processo-contratacao-edital-2026"
+    },
+    {
+      "data": "2027-01-01",
+      "concurso": "pmba_soldado_cfo",
+      "tipo": "fraca",
+      "resumo": "O prazo de dezembro/2026 para o edital de Soldado/CFO da PMBA se esgotou sem publicação; em 30/12/2026 o comandante-geral passou a citar março de 2027 como novo prazo previsto. Segue sem banca definida e sem publicação no Diário Oficial. PCBA e CFS de Sargentos sem novidade desde a última checagem.",
+      "fonte": "https://jcconcursos.com.br/noticia/concursos/concurso-pm-ba-edital-para-2700-vagas-ate-marco-segundo-comandante-147388"
     }
   ]
 }
